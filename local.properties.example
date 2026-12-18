@@ -1,0 +1,12 @@
+# Copy this file to local.properties (never commit it) and set the SDK path.
+sdk.dir=C\:\\Users\\your-user\\AppData\\Local\\Android\\Sdk
+
+# Optional: release signing. The keystore and passwords are not part of this repository.
+# Without these values `assembleRelease` builds an unsigned APK.
+# volna.storeFile=C:/path/to/release.jks
+# volna.storePassword=change-me
+# volna.keyAlias=volna
+# volna.keyPassword=change-me
+#
+# The same values can be provided via environment variables:
+# VOLNA_STORE_FILE, VOLNA_STORE_PASSWORD, VOLNA_KEY_ALIAS, VOLNA_KEY_PASSWORD

@@ -1,0 +1,26 @@
+# Gradle
+.gradle/
+build/
+app/build/
+.kotlin/
+
+# Local configuration and secrets (never commit)
+local.properties
+app/keystore/
+*.jks
+*.keystore
+
+# Build artifacts and logs
+*.apk
+build-log.txt
+compile-log.txt
+test-log.txt
+apk-verify.txt
+apk.txt
+
+# IDE
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
